@@ -1,0 +1,32 @@
+[
+  {
+    "username": "Admin",
+    "password": "admin123",
+    "type": "valid"
+  },
+  {
+    "username": "Admin",
+    "password": "wrongpassword",
+    "type": "invalid"
+  },
+  {
+    "username": "WrongUser",
+    "password": "admin123",
+    "type": "invalid"
+  },
+  {
+    "username": "",
+    "password": "admin123",
+    "type": "invalid"
+  },
+  {
+    "username": "Admin",
+    "password": "",
+    "type": "invalid"
+  },
+  {
+    "username": "",
+    "password": "",
+    "type": "invalid"
+  }
+]
